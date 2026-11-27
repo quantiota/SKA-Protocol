@@ -1,5 +1,11 @@
 # SKA Protocol
 
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HS5ZJHJG"><img src="banner/ska-protocol-banner.png" alt="How to Build Your Own AI Agent with Claude Code — the book of the AI Agent Host, Lab and Farm" width="100%"></a>
+</p>
+<p align="center">The book of the SKA Protocol · <a href="https://www.amazon.com/dp/B0HS5ZJHJG">Get it on Kindle</a></p>
+
+
 ## A Systems Project for a Sovereign AI-Agent Federation
 
 ### AI Agent Farm Infrastructure
